@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16272a">
+<title>云山巨城 · 山水漫游</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<canvas id="landscape" aria-label="云山巨城实时三维场景"></canvas>
+<div id="veil"></div>
+<header>
+  <h1>云山巨城</h1><span class="seal">山水</span>
+  <div class="tools">
+    <button id="sound" aria-label="开启环境音" title="开启环境音" data-i="mute"></button>
+    <button id="help" aria-label="游览指南" title="游览指南" data-i="help"></button>
+    <button id="full" aria-label="全屏" title="全屏" data-i="full"></button>
+  </div>
+</header>
+<footer>
+  <section id="sights">
+   <button id="prev" aria-label="上个视角" data-i="prev"></button>
+   <button id="point" aria-label="选择视角" title="选择视角">山河全景</button>
+   <button id="next" aria-label="下个视角" data-i="next"></button>
+   <b></b>
+   <button id="enter" class="border"><span data-i="feet"></span>沿路漫游</button>
+  </section>
+  <section id="travel" hidden>
+    <button id="exit" title="退出漫游" aria-label="退出漫游" data-i="leave"></button>
+    <button id="march" title="暂停脚步" aria-label="暂停脚步" data-i="pause"></button>
+    <button id="place" aria-label="沿途站点">锦溪市</button>
+    <input type="range" id="road" aria-label="漫游进度" min="0" max="1000" value="0">
+    <button id="speed" aria-label="切换行走速度">1×</button>
+  </section>
+  <section id="clock">
+    <button id="toggle" aria-label="暂停时间" title="暂停时间" data-i="pause"></button>
+    <button id="sun" aria-label="选择时辰" title="选择时辰"><span id="dayIcon" data-i="day"></span><time id="hour">08:20</time></button>
+    <input type="range" id="cycle" min="0" max="1439" value="500" step="1" aria-label="一天中的时间">
+  </section>
+  <nav id="menu" hidden aria-label="景点"></nav>
+  <nav id="when" hidden aria-label="时辰">
+   <button data-t="6">日出</button><button data-t="12">正午</button><button data-t="17.7">暮色</button><button data-t="23">夜深</button>
+  </nav>
+</footer>
+<dialog id="guide">
+  <button id="close" aria-label="关闭" data-i="close"></button>
+  <h2>游览指南</h2>
+  <h3>纵览群山</h3>
+  <p>拖动画面环绕，滚轮或双指捏合推拉。右键拖动可平移。点击景名选择视角。</p>
+  <p>按 <kbd>W A S D</kbd> 进入自由飞行，拖动转向，<kbd>Q</kbd> 降低，<kbd>E</kbd> 升高，按住 <kbd>Shift</kbd> 加速。</p>
+  <h3>沿路登临</h3>
+  <p>从锦溪市过长虹桥，经听瀑阁登揽云亭。点击站名跳转，拖动进度或按 <kbd>W</kbd> <kbd>S</kbd> 前后走，拖动画面环顾，双击回正。</p>
+  <h3>观日听泉</h3>
+  <p>拖动右侧时间轴定格光景，点击时钟选时辰，旁边的播放键恢复昼夜流转。右上角可开启环境音。</p>
+  <div class="keys"><span><kbd>H</kbd> 隐藏界面</span><span><kbd>R</kbd> 返回全景</span></div>
+</dialog>
+<div id="load">正在铺展山河…</div>
+<script>/*APP*/</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "yunshan",
+  "version": "1.0.0",
+  "description": "云山巨城 · 实时体素山水漫游",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node verify.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource/ma-shan-zheng": "^5.3.2",
+    "esbuild": "^0.25.10",
+    "three": "^0.180.0"
+  }
+}
